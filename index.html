@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư viện ảnh tương tác</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Góc Ảnh Nghệ Thuật</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#" style="color: white; text-decoration: none;">Trang chủ</a></li>
+            <li><a href="#" style="color: white; text-decoration: none;">Bộ sưu tập</a></li>
+            <li><a href="#" style="color: white; text-decoration: none;">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div id="image">
+            Hover over an image below to display here.
+        </div>
+
+        <div class="preview-container">
+            <img class="preview" 
+                 alt="Hoa hướng dương rực rỡ" 
+                 src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=500" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="undo()">
+
+            <img class="preview" 
+                 alt="Rừng thông buổi sớm" 
+                 src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="undo()">
+
+            <img class="preview" 
+                 alt="Bãi biển hoàng hôn" 
+                 src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="undo()">
+        </div>
+
+        <p>
+            Di chuột qua các hình ảnh trên để xem kích thước lớn hơn và mô tả chi tiết của từng tấm hình. 
+            Hệ thống sẽ tự động cập nhật nội dung dựa trên lựa chọn của bạn.
+        </p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Dự án học tập của Sơn</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
